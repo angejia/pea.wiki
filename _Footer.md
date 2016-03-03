@@ -1,1 +1,1 @@
-[安个家](http://www.angejia.com/)荣誉出品
+[安个家](http://www.angejia.com/)出品
